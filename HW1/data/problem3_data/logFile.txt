@@ -1,0 +1,17 @@
+
+hpeesofsim (*) 572.shp Mar 28 2023, MINT version 5
+    (64-bit windows built: Tue Mar 28, 2023 23:58:00 +0000)
+
+
+***** Simulation started at Wed Nov 25 00:34:16 2026
+      Running on host: "user"
+      In Directory: "D:\Power_delivery_HW\HW1\data"
+      Process ID: 28572
+
+
+SP SP1[1] <HW1_lib:problem3:schematic>   freq=(10 Hz->1 GHz)
+
+
+Resource usage:
+  Total stopwatch time     =     5.13 seconds.
+

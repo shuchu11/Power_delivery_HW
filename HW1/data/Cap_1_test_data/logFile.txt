@@ -1,0 +1,27 @@
+
+hpeesofsim (*) 572.shp Mar 28 2023, MINT version 5
+    (64-bit windows built: Tue Mar 28, 2023 23:58:00 +0000)
+
+
+***** Simulation started at Tue Nov 24 14:28:48 2026
+      Running on host: "user"
+      In Directory: "D:\Power_delivery_HW\HW1\data"
+      Process ID: 21804
+
+
+SP SP1[1] <HW1_lib:Cap_1_test:schematic>   freq=(100 kHz->1 GHz)
+Warning detected by hpeesofsim during SP analysis `SP1'.
+    Data in the Touchstone file `D:/Power_delivery_HW/HW1_Decap_file/C3.s2p'
+    does not cover the requested value of `freq'.
+    Therefore, the required data was obtained by extrapolation.
+
+Warning detected by hpeesofsim during SP analysis `SP1'.
+    Data in the Touchstone file `D:/Power_delivery_HW/HW1_Decap_file/C4.s2p'
+    does not cover the requested value of `freq'.
+    Therefore, the required data was obtained by extrapolation.
+
+
+
+Resource usage:
+  Total stopwatch time     =     4.85 seconds.
+

@@ -1,0 +1,21 @@
+
+hpeesofsim (*) 572.shp Mar 28 2023, MINT version 5
+    (64-bit windows built: Tue Mar 28, 2023 23:58:00 +0000)
+
+
+***** Simulation started at Tue Nov 24 16:46:35 2026
+      Running on host: "user"
+      In Directory: "D:\Power_delivery_HW\HW1\data"
+      Process ID: 39244
+
+
+4 spare nodes and 6 spare devices are removed.
+The details can be found in file 'D:\Power_delivery_HW\HW1\data\.\problem2_f_data\spare_removal.txt'.
+
+
+SP SP1[1] <HW1_lib:problem2_f:schematic>   freq=(100 kHz->1 GHz)
+
+
+Resource usage:
+  Total stopwatch time     =     5.00 seconds.
+

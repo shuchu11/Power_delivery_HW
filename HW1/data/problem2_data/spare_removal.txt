@@ -1,0 +1,13 @@
+(nil
+    spare_node_list(2)
+       (
+            "N__11"
+            "N__13"
+        )
+    spare_inst_list(3)
+       (
+            "C4"
+            "L6"
+            "R4"
+        )
+)
